@@ -1,0 +1,3 @@
+C:/tarea-hash-csv/cpp-hash/cmake-build-debug/CMakeFiles/cpp_hash.dir
+C:/tarea-hash-csv/cpp-hash/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/tarea-hash-csv/cpp-hash/cmake-build-debug/CMakeFiles/rebuild_cache.dir
